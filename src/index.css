@@ -1,0 +1,41 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --brown-dark: #3E2723;
+  --brown-medium: #5D4037;
+  --brown-light: #8D6E63;
+  --gold: #D4AF37;
+  --gold-light: #F4E5C2;
+  --white: #FFFFFF;
+  --cream: #FAF8F3;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: var(--brown-dark);
+  background-color: var(--cream);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+input, textarea, select {
+  font-family: inherit;
+}
